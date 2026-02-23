@@ -21,3 +21,4 @@ obj/
 # Logs
 *.tlog
 *.log
+tasks.json
